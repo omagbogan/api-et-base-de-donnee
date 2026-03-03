@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant Santé</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>🩺 Assistant Santé</h1>
+            <p>Analyse de symptômes & Médicaments</p>
+        </header>
+
+        <main class="card">
+            <div class="form-group">
+                <label for="symptomsInput">Quel est votre symptôme ?</label>
+                <input type="text" id="symptomsInput" placeholder="Ex: fièvre, toux, mal de dos...">
+            </div>
+
+            <button id="btnAnalyser" onclick="analyserSante()">
+                Lancer l'analyse
+            </button>
+
+            <div id="loader" class="loader" style="display:none;">Traitement en cours...</div>
+
+            <div id="resultats" class="result-box"></div>
+        </main>
+
+        </section>
+
+        <footer>
+            <p>⚠️ <strong>Attention :</strong> Ce projet est éducatif. Consultez un médecin pour tout avis médical.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
